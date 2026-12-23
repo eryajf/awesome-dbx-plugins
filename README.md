@@ -103,6 +103,8 @@
 | [thinkgem/ermaster](https://github.com/thinkgem/ermaster) | ![stars](https://img.shields.io/github/stars/thinkgem/ermaster?color=f2f08d&logo=github) | [![release](https://img.shields.io/github/v/release/thinkgem/ermaster)](https://github.com/thinkgem/ermaster/releases) |  |
 | [hushloop/dbx-plugin-s3plus](https://github.com/hushloop/dbx-plugin-s3plus) | ![stars](https://img.shields.io/github/stars/hushloop/dbx-plugin-s3plus?color=f2f08d&logo=github) | [![release](https://img.shields.io/github/v/release/hushloop/dbx-plugin-s3plus)](https://github.com/hushloop/dbx-plugin-s3plus/releases) |  |
 | [forthedreamhy/dbx-plugin-localcse](https://github.com/forthedreamhy/dbx-plugin-localcse) | ![stars](https://img.shields.io/github/stars/forthedreamhy/dbx-plugin-localcse?color=f2f08d&logo=github) | [![release](https://img.shields.io/github/v/release/forthedreamhy/dbx-plugin-localcse)](https://github.com/forthedreamhy/dbx-plugin-localcse/releases) |  |
+| [YankJun/dbx-plugin-yank-api](https://github.com/YankJun/dbx-plugin-yank-api) | ![stars](https://img.shields.io/github/stars/YankJun/dbx-plugin-yank-api?color=f2f08d&logo=github) | [![release](https://img.shields.io/github/v/release/YankJun/dbx-plugin-yank-api)](https://github.com/YankJun/dbx-plugin-yank-api/releases) |  |
+| [nmgwr/dbx_plugin_projectManager](https://github.com/nmgwr/dbx_plugin_projectManager) | ![stars](https://img.shields.io/github/stars/nmgwr/dbx_plugin_projectManager?color=f2f08d&logo=github) | [![release](https://img.shields.io/github/v/release/nmgwr/dbx_plugin_projectManager)](https://github.com/nmgwr/dbx_plugin_projectManager/releases) |  |
 <!-- dbx-plugin-table:end -->
 
 ## 贡献指南
